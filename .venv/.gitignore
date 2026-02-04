@@ -1,11 +1,2 @@
-# Entorno virtual
-.venv/
-__pycache__/
-
-# Python
-*.pyc
-*.pyo
-*.pyd
-
-# OS
-.DS_Store
+# Created by venv; see https://docs.python.org/3/library/venv.html
+*
