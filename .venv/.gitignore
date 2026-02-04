@@ -1,0 +1,11 @@
+# Entorno virtual
+.venv/
+__pycache__/
+
+# Python
+*.pyc
+*.pyo
+*.pyd
+
+# OS
+.DS_Store
